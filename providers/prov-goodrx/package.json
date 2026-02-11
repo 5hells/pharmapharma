@@ -1,0 +1,16 @@
+{
+  "name": "prov-goodrx",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/web": "^0.0.330"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "puppeteer": "^24.37.2"
+  }
+}
